@@ -1,0 +1,252 @@
+body {
+    margin: 0;
+    font-family: Arial;
+
+    background-image: url("images/background.jpg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.header {
+    background-color: #1e5f4b;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header button {
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.welcome {
+    text-align: center;
+    margin: 50px 0 30px;
+}
+
+.welcome h1 {
+    color: #fafbfd;
+}
+
+.colleges {
+    display: grid;
+    grid-template-columns: repeat(2, 250px);
+    justify-content: center;
+    gap: 25px;
+}
+
+
+.college {
+    background: rgba(255, 255, 255, 0.22);
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, 0.4);
+
+    padding: 30px;
+    text-align: center;
+
+    border-radius: 16px;
+
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+
+    transition: 0.3s;
+}
+
+.college:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.32);
+}
+
+.college button {
+    background: #23bcde;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 10;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 350px;
+    max-width: 85%;
+    text-align: center;
+    position: relative;
+}
+
+.close {
+    position: absolute;
+    right: 18px;
+    top: 10px;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.subjects {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.subjects button {
+    padding: 12px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.logo h2 {
+    margin: 0;
+}
+
+.logo p {
+    margin: 5px 0 0;
+    font-size: 13px;
+}
+.attendance-modal {
+    display: none;
+    position: fixed;
+    z-index: 20;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+
+    justify-content: center;
+    align-items: center;
+}
+
+.attendance-box {
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(15px);
+
+    padding: 35px;
+    width: 350px;
+    max-width: 85%;
+
+    border-radius: 18px;
+    text-align: center;
+
+    box-shadow: 0 10px 35px #0004;
+}
+
+.attendance-box h2 {
+    color: #1e3a5f;
+}
+
+.attendance-box p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.attendance-box input {
+    width: 90%;
+    padding: 13px;
+    margin: 10px 0;
+
+    border: 1px solid #ccc;
+    border-radius: 8px;
+
+    font-size: 14px;
+}
+
+.attendance-box button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 15px;
+
+    background: #2563eb;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.attendance-box button:hover {
+    background: #1e40af;
+    transform: translateY(-2px);
+}
+.attendance-result {
+    display: none;
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 12px;
+    font-weight: bold;
+    text-align: center;
+    font-size: 16px;
+}
+
+.attendance-result.success {
+    display: block;
+    background: #dcfce7;
+    color: #15803d;
+    border: 1px solid #86efac;
+}
+
+.attendance-result.error {
+    display: block;
+    background: #fee2e2;
+    color: #b91c1c;
+    border: 1px solid #fca5a5;
+}
+
+.result-icon {
+    font-size: 35px;
+    display: block;
+    margin-bottom: 5px;
+}
+/* Success check animation */
+.result-icon {
+    display: inline-block;
+    animation: popIn 0.4s ease;
+}
+
+@keyframes popIn {
+    0% {
+        transform: scale(0);
+        opacity: 0;
+    }
+
+    70% {
+        transform: scale(1.3);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}

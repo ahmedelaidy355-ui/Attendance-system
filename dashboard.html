@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+    <div class="header">
+
+    <div class="logo">
+        <img src="images/logo.jpeg" alt="College Logo">
+
+        <div>
+            <h2>Student Portal</h2>
+            <p>جامعه العبور للعلوم و التكنولوجيا</p>
+        </div>
+    </div>
+
+    <button type="button" onclick="window.location.href='login.html'">Logout</button>
+
+</div>
+
+    <div class="welcome">
+        <h1>Welcome, Student!</h1>
+        <p>Select Your College</p>
+    </div>
+
+    <div class="colleges">
+
+        <div class="college">
+            <h2>COMPUTER SCIENCE</h2>
+            <button onclick="openModal('Computer Science')">Select</button>
+        </div>
+
+        <div class="college">
+            <h2> ENGINEERING</h2>
+            <button onclick="openModal('Engineering')">Select</button>
+        </div>
+
+        <div class="college">
+            <h2> BUSINESS</h2>
+            <button onclick="openModal('Business')">Select</button>
+        </div>
+
+        <div class="college">
+            <h2>PHARMACY</h2>
+            <button onclick="openModal('Pharmacy')">Select</button>
+        </div>
+
+    </div>
+<div class="modal" id="subjectsModal">
+
+    <div class="modal-content">
+
+        <span class="close" onclick="closeModal()">&times;</span>
+
+        <h2 id="collegeTitle">Choose Your Subject</h2>
+
+        <div class="subjects">
+            <div class="subjects" id="subjectsList">
+</div>
+        </div>
+
+    </div>
+</div>
+    <div class="attendance-modal" id="attendanceModal">
+
+    <div class="attendance-box">
+
+        <span class="close"
+        onclick="closeAttendance()">&times;</span>
+
+        <h2 id="subjectTitle">Subject Name</h2>
+
+        <p>Register Your Attendance</p>
+
+        <input type="text"
+        id="studentID"
+        placeholder="Enter Your University ID">
+
+        <input type="text"
+        id="attendanceCode"
+        placeholder="Enter Attendance Code">
+
+        <button onclick="submitAttendance()">
+            Confirm Attendance
+        </button>
+        <div id="attendanceResult" class="attendance-result">
+</div>
+
+    </div>
+
+</div>
+
+
+
+<script src="dashboard.js"></script>
+</body>
+</html>
